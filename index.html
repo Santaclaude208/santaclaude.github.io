@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SantaClaude — Học tập & Ôn thi Đa Môn</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🎅</div>
+        <div>
+          <div class="brand-title">SantaClaude</div>
+          <div class="brand-sub">Gia sư AI & Ôn thi đa môn</div>
+        </div>
+      </div>
+
+      <div class="ws-box">
+        <div class="ws-label">Không gian / Khách hàng</div>
+        <select id="workspaceSelect" class="ws-select"></select>
+        <button id="addWorkspaceBtn" class="btn btn-sm" style="width:100%;margin-top:8px;background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.18);">
+          + Thêm hồ sơ khách hàng
+        </button>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-heading">Điều hướng</div>
+        <button class="nav-btn active" data-view="dashboard">🏠 Tổng quan môn học</button>
+        <button class="nav-btn" data-view="import">📥 Nhập từ NotebookLM / Gemini</button>
+        <button class="nav-btn" data-view="mistakes">📌 Sổ tay lỗi sai & Lịch sử</button>
+        <button class="nav-btn" data-view="customers">👥 Khách hàng & Bán khóa học</button>
+        <button class="nav-btn" data-view="settings">⚙️ Database & Gemini AI</button>
+      </div>
+
+      <div class="nav-section" style="margin-top:6px;">
+        <div class="nav-heading">Môn học của bạn</div>
+        <div id="sidebarSubjects"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div>💾 Lưu trữ: IndexedDB + Supabase</div>
+        <div id="sidebarAiStatus" style="margin-top:4px;">🤖 Gia sư: Offline Smart</div>
+      </div>
+    </aside>
+
+    <main id="mainContent" class="main">
+      <div class="card">Đang tải dữ liệu học tập...</div>
+    </main>
+  </div>
+
+  <div id="toastContainer"></div>
+
+  <script src="./js/data-seed.js"></script>
+  <script src="./js/db.js"></script>
+  <script src="./js/ai-importer.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
